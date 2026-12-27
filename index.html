@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REYXA — Jasa Edit Alight Motion & Status WA HD</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Space Grotesk & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Space Grotesk"', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#05070e',
+                        card: '#0b1020',
+                        neonCyan: '#00f2fe',
+                        neonBlue: '#4facfe',
+                        neonPurple: '#a855f7',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #05070e;
+            color: #f8fafc;
+            background-image: 
+                radial-gradient(circle at 15% 15%, rgba(0, 242, 254, 0.08) 0%, transparent 40%),
+                radial-gradient(circle at 85% 30%, rgba(168, 85, 247, 0.1) 0%, transparent 45%),
+                radial-gradient(circle at 50% 85%, rgba(79, 172, 254, 0.08) 0%, transparent 45%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Subtle grid overlay for futuristic editing vibe */
+        .bg-grid {
+            background-size: 36px 36px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            background: rgba(11, 16, 32, 0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Neon Glow Border Highlight */
+        .glow-cyan-purple {
+            box-shadow: 0 0 25px -5px rgba(0, 242, 254, 0.25), 0 0 30px -10px rgba(168, 85, 247, 0.3);
+        }
+
+        .text-neon-gradient {
+            background: linear-gradient(135deg, #00f2fe 0%, #4facfe 45%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 22px rgba(0, 242, 254, 0.35));
+        }
+
+        .btn-neon {
+            background: linear-gradient(135deg, #00f2fe 0%, #4facfe 50%, #9333ea 100%);
+            background-size: 200% auto;
+            transition: all 0.3s ease;
+        }
+        .btn-neon:hover {
+            background-position: right center;
+            box-shadow: 0 0 25px rgba(0, 242, 254, 0.45);
+            transform: translateY(-2px);
+        }
+        .btn-neon:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-grid antialiased selection:bg-cyan-400 selection:text-slate-950">
+
+    <!-- Toast Notification Container -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-4">
+        <div class="flex items-center gap-2.5 bg-slate-900/95 border border-cyan-400/50 text-cyan-300 px-5 py-3 rounded-2xl shadow-2xl backdrop-blur-md">
+            <svg class="w-5 h-5 text-cyan-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+            </svg>
+            <span id="toast-message" class="text-sm font-semibold tracking-wide">Berhasil disalin!</span>
+        </div>
+    </div>
+
+    <!-- Main Container (Poster-style max width on desktop, full fluid on mobile) -->
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-10 sm:space-y-12">
+
+        <!-- 1. HERO SECTION / POSTER HEADER -->
+        <header class="glass-card rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden glow-cyan-purple">
+            <!-- Decorative ambient orbs -->
+            <div class="absolute -top-16 -left-16 w-44 h-44 bg-cyan-500/20 rounded-full blur-3xl pointer-events-none animate-pulse-slow"></div>
+            <div class="absolute -bottom-16 -right-16 w-48 h-48 bg-purple-600/20 rounded-full blur-3xl pointer-events-none animate-pulse-slow"></div>
+
+            <!-- Live Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-cyan-300 tracking-wider uppercase mb-5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                <span>Open Order • Fast Respon</span>
+            </div>
+
+            <!-- Brand Title -->
+            <h1 class="font-display font-extrabold text-5xl sm:text-7xl tracking-tight text-neon-gradient leading-none mb-3">
+                REYXA
+            </h1>
+
+            <!-- Tagline -->
+            <p class="text-base sm:text-xl font-semibold text-slate-200 max-w-lg mx-auto leading-relaxed">
+                Jasa Edit Video <span class="text-cyan-400">Alight Motion</span> &amp; <span class="text-purple-400">Status WA HD</span>
+            </p>
+            <p class="text-xs sm:text-sm text-slate-400 mt-1.5 max-w-md mx-auto">
+                Kualitas tajam, transisi mulus, dan siap upload tanpa pecah di WhatsApp, TikTok, maupun Reels.
+            </p>
+
+            <!-- Highlight Badges -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mt-6">
+                <span class="px-3 py-1.5 rounded-xl bg-cyan-500/10 border border-cyan-400/25 text-cyan-300 text-xs font-semibold flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    Anti Pecah
+                </span>
+                <span class="px-3 py-1.5 rounded-xl bg-purple-500/10 border border-purple-400/25 text-purple-300 text-xs font-semibold flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    Transisi Smooth
+                </span>
+                <span class="px-3 py-1.5 rounded-xl bg-blue-500/10 border border-blue-400/25 text-blue-300 text-xs font-semibold flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    Fast Respon
+                </span>
+                <span class="px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-400/25 text-emerald-300 text-xs font-semibold flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    Full HD / 60fps
+                </span>
+            </div>
+
+            <!-- CTA Buttons -->
+            <div class="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="#harga" class="w-full sm:w-auto btn-neon text-slate-950 font-bold text-sm px-7 py-3.5 rounded-2xl shadow-lg flex items-center justify-center gap-2">
+                    <span>Lihat Daftar Harga</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                </a>
+                <a href="#pembayaran" class="w-full sm:w-auto bg-white/5 hover:bg-white/10 border border-white/15 text-slate-100 font-semibold text-sm px-7 py-3.5 rounded-2xl transition flex items-center justify-center gap-2">
+                    <span>Metode Pembayaran</span>
+                </a>
+            </div>
+        </header>
+
+        <!-- 2. PRICE LIST (DAFTAR HARGA) -->
+        <section id="harga" class="space-y-5">
+            <div class="flex items-center justify-between px-1">
+                <div>
+                    <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight">Daftar Harga</h2>
+                    <p class="text-xs sm:text-sm text-slate-400">Pilih durasi edit sesuai kebutuhan kontenmu.</p>
+                </div>
+                <span class="hidden sm:inline-flex text-xs font-semibold text-cyan-400 bg-cyan-500/10 border border-cyan-500/20 px-3 py-1 rounded-full">Harga Terjangkau</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                <!-- Card 1: 15 Detik (8K) -->
+                <div class="glass-card rounded-3xl p-6 flex flex-col justify-between relative group hover:border-cyan-400/40 transition-all duration-300">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-xl bg-slate-800 text-cyan-300 text-xs font-bold border border-white/10">15 DETIK</span>
+                            <span class="text-xs text-slate-400 font-medium">Singkat &amp; Padat</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-1">Paket 15 Detik</h3>
+                        <div class="flex items-baseline gap-1.5 my-3">
+                            <span class="text-3xl sm:text-4xl font-display font-extrabold text-white">Rp 8.000</span>
+                            <span class="text-sm font-bold text-cyan-400">(8K)</span>
+                        </div>
+                        <p class="text-sm text-slate-300 leading-relaxed mb-5">
+                            Cocok untuk Status WA HD, Reels, &amp; TikTok singkat dengan hasil bersih dan jernih.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-300 mb-6">
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-cyan-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                                Render HD / 60fps Anti Pecah
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-cyan-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                                Preset / Transisi Alight Motion
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-cyan-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                                Revisi ringan 1x
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectPackage('Paket 15 Detik — Rp 8.000 (8K)')" class="w-full py-3.5 px-4 rounded-2xl bg-white/5 hover:bg-cyan-500/20 border border-cyan-400/30 text-cyan-300 font-bold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                        <span>Pilih Paket 8K</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+                    </button>
+                </div>
+
+                <!-- Card 2: 30 Detik (10K) - BEST VALUE -->
+                <div class="glass-card rounded-3xl p-6 flex flex-col justify-between relative border-purple-400/50 glow-cyan-purple hover:border-cyan-400/70 transition-all duration-300">
+                    <!-- Popular Badge -->
+                    <div class="absolute -top-3 right-5 bg-gradient-to-r from-cyan-400 to-purple-500 text-slate-950 text-[11px] font-extrabold px-3.5 py-1 rounded-full uppercase tracking-wider shadow-lg">
+                        Best Value • Populer
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-xl bg-purple-500/20 text-purple-300 text-xs font-bold border border-purple-400/30">30 DETIK</span>
+                            <span class="text-xs text-cyan-300 font-semibold">Paling Laris</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white mb-1">Paket 30 Detik</h3>
+                        <div class="flex items-baseline gap-1.5 my-3">
+                            <span class="text-3xl sm:text-4xl font-display font-extrabold text-neon-gradient">Rp 10.000</span>
+                            <span class="text-sm font-bold text-purple-300">(10K)</span>
+                        </div>
+                        <p class="text-sm text-slate-200 leading-relaxed mb-5">
+                            Cocok untuk Status WA HD, jedag-jedug, &amp; edit estetik lengkap yang lebih puas.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-200 mb-6">
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-purple-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                                Full HD / 60fps Super Jernih
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-purple-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                                Full Jedag-Jedug / Estetik Smooth
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-purple-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
+                                Bonus Color Grading / CC Premium
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectPackage('Paket 30 Detik — Rp 10.000 (10K)')" class="w-full py-3.5 px-4 rounded-2xl btn-neon text-slate-950 font-bold text-sm shadow-lg flex items-center justify-center gap-2 cursor-pointer">
+                        <span>Pilih Paket 10K</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. METODE PEMBAYARAN -->
+        <section id="pembayaran" class="space-y-5">
+            <div class="px-1">
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight">Metode Pembayaran</h2>
+                <p class="text-xs sm:text-sm text-slate-400">Ketuk tombol salin untuk menyalin nomor tujuan dengan cepat.</p>
+            </div>
+
+            <!-- E-Wallet & Bank Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-4">
+                <!-- DANA -->
+                <div class="glass-card rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-blue-400/40 transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-xl bg-blue-500/20 border border-blue-400/30 flex items-center justify-center text-blue-400 font-display font-extrabold text-sm">
+                                D
+                            </div>
+                            <span class="font-bold text-white text-base">DANA</span>
+                        </div>
+                        <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-blue-500/10 text-blue-300">E-Wallet</span>
+                    </div>
+                    <div>
+                        <p class="font-mono font-bold text-base text-slate-100 tracking-wide">083153778513</p>
+                    </div>
+                    <button type="button" onclick="copyText('083153778513', 'Nomor DANA berhasil disalin!')" class="w-full py-2.5 px-3 rounded-xl bg-blue-500/15 hover:bg-blue-500/25 border border-blue-400/30 text-blue-300 text-xs font-bold flex items-center justify-center gap-1.5 transition cursor-pointer">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        Salin Nomor
+                    </button>
+                </div>
+
+                <!-- GoPay -->
+                <div class="glass-card rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-cyan-400/40 transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-xl bg-cyan-500/20 border border-cyan-400/30 flex items-center justify-center text-cyan-300 font-display font-extrabold text-sm">
+                                G
+                            </div>
+                            <span class="font-bold text-white text-base">GoPay</span>
+                        </div>
+                        <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300">E-Wallet</span>
+                    </div>
+                    <div>
+                        <p class="font-mono font-bold text-base text-slate-100 tracking-wide">083153778513</p>
+                    </div>
+                    <button type="button" onclick="copyText('083153778513', 'Nomor GoPay berhasil disalin!')" class="w-full py-2.5 px-3 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-400/30 text-cyan-300 text-xs font-bold flex items-center justify-center gap-1.5 transition cursor-pointer">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        Salin Nomor
+                    </button>
+                </div>
+
+                <!-- SeaBank -->
+                <div class="glass-card rounded-2xl p-4 flex flex-col justify-between gap-3 hover:border-orange-400/40 transition">
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-xl bg-orange-500/20 border border-orange-400/30 flex items-center justify-center text-orange-400 font-display font-extrabold text-sm">
+                                S
+                            </div>
+                            <span class="font-bold text-white text-base">SeaBank</span>
+                        </div>
+                        <span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-orange-500/10 text-orange-300">Bank</span>
+                    </div>
+                    <div>
+                        <p class="font-mono font-bold text-base text-slate-100 tracking-wide">901292334773</p>
+                    </div>
+                    <button type="button" onclick="copyText('901292334773', 'Nomor rekening SeaBank berhasil disalin!')" class="w-full py-2.5 px-3 rounded-xl bg-orange-500/15 hover:bg-orange-500/25 border border-orange-400/30 text-orange-300 text-xs font-bold flex items-center justify-center gap-1.5 transition cursor-pointer">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                        Salin Rekening
+                    </button>
+                </div>
+            </div>
+
+            <!-- QRIS Prominent Card -->
+            <div class="glass-card rounded-3xl p-5 sm:p-7 border-cyan-400/25">
+                <div class="flex flex-col md:flex-row items-center gap-6">
+                    <!-- QRIS Image / Frame Slot -->
+                    <div class="w-full max-w-[260px] shrink-0 mx-auto">
+                        <div class="bg-white rounded-2xl p-3 shadow-2xl border-2 border-cyan-400/40 text-center">
+                            <!-- Preview Container -->
+                            <div id="qris-preview-box" class="aspect-[3/4] w-full rounded-xl bg-slate-100 border border-slate-200 overflow-hidden flex flex-col items-center justify-center relative">
+                                <img id="qris-image" src="" alt="QRIS REYAN DEDY SAPUTRA" class="hidden w-full h-full object-contain bg-white">
+                                <div id="qris-placeholder" class="p-4 flex flex-col items-center justify-center text-slate-500 space-y-2">
+                                    <svg class="w-12 h-12 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 4a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H4a1 1 0 01-1-1V4zm12 0a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1V4zM3 16a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1H4a1 1 0 01-1-1v-4zm12 0h2m4 0h-2m0 0v2m0-2v-2m0 6h2m-6-2h2v2"></path>
+                                    </svg>
+                                    <span class="text-xs font-bold text-slate-700 leading-tight">Slot Kode QRIS</span>
+                                    <span class="text-[10px] text-slate-400 leading-snug">
+                                        Klik tombol di bawah untuk menampilkan file:<br>
+                                        <strong class="text-slate-600">Kode QRIS REYAN DEDY SAPUTRA, Makanan &amp; Minuman (6).jpg</strong>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Client-side Image Loader Button -->
+                        <label class="mt-3 w-full py-2.5 px-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 text-xs font-semibold flex items-center justify-center gap-2 cursor-pointer transition">
+                            <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                            <span>Pasang Gambar QRIS (JPG/PNG)</span>
+                            <input type="file" accept="image/*" class="hidden" onchange="previewQRIS(event)">
+                        </label>
+                    </div>
+
+                    <!-- QRIS Details -->
+                    <div class="flex-1 text-center md:text-left space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-300 text-xs font-bold uppercase tracking-wider">
+                            QRIS (GoPay Merchant)
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Nama Merchant</p>
+                            <h3 class="font-display font-bold text-xl sm:text-2xl text-white mt-0.5">
+                                REYAN DEDY SAPUTRA, MAKAN
+                            </h3>
+                        </div>
+                        <div class="inline-flex flex-col sm:flex-row sm:items-center gap-2 bg-slate-900/80 border border-white/10 rounded-2xl px-4 py-3">
+                            <div>
+                                <p class="text-[10px] text-slate-400 uppercase tracking-wider font-semibold">NMID</p>
+                                <p class="font-mono font-bold text-sm text-cyan-300">ID1026486672953</p>
+                            </div>
+                            <button type="button" onclick="copyText('ID1026486672953', 'NMID berhasil disalin!')" class="sm:ml-3 px-3 py-1.5 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 text-xs font-bold transition cursor-pointer">
+                                Salin NMID
+                            </button>
+                        </div>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Scan QRIS dari semua bank &amp; e-wallet (<span class="text-white font-semibold">GoPay, DANA, OVO, ShopeePay, BCA, Mandiri, BNI, BRI</span>, dll).
+                        </p>
+                        <div class="flex flex-wrap justify-center md:justify-start gap-2 pt-1">
+                            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-semibold text-slate-300">GoPay</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-semibold text-slate-300">DANA</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-semibold text-slate-300">OVO</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-semibold text-slate-300">ShopeePay</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-semibold text-slate-300">BCA</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-semibold text-slate-300">Mandiri</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-semibold text-slate-300">BNI / BRI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. QUICK ORDER / KONFIRMASI WHATSAPP -->
+        <section id="order" class="glass-card rounded-3xl p-6 sm:p-8 border-purple-400/25">
+            <div class="mb-6">
+                <h2 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight">Konfirmasi &amp; Pesan Cepat</h2>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1">Isi detail di bawah untuk langsung mengirim format pesanan ke WhatsApp admin.</p>
+            </div>
+
+            <form id="order-form" onsubmit="sendToWhatsApp(event)" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Nama -->
+                    <div>
+                        <label for="customer-name" class="block text-xs font-semibold text-slate-300 mb-1.5">Nama Kamu</label>
+                        <input type="text" id="customer-name" required placeholder="Contoh: Raka" class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 focus:border-cyan-400 focus:outline-none text-sm text-white placeholder-slate-500 transition">
+                    </div>
+
+                    <!-- Pilih Paket -->
+                    <div>
+                        <label for="selected-package" class="block text-xs font-semibold text-slate-300 mb-1.5">Pilih Paket</label>
+                        <select id="selected-package" class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 focus:border-cyan-400 focus:outline-none text-sm text-white transition">
+                            <option value="Paket 15 Detik — Rp 8.000 (8K)">Paket 15 Detik — Rp 8.000 (8K)</option>
+                            <option value="Paket 30 Detik — Rp 10.000 (10K)" selected>Paket 30 Detik — Rp 10.000 (10K)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Metode Pembayaran -->
+                <div>
+                    <label for="payment-method" class="block text-xs font-semibold text-slate-300 mb-1.5">Metode Pembayaran</label>
+                    <select id="payment-method" class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 focus:border-cyan-400 focus:outline-none text-sm text-white transition">
+                        <option value="QRIS">QRIS (REYAN DEDY SAPUTRA, MAKAN)</option>
+                        <option value="DANA (083153778513)">DANA (083153778513)</option>
+                        <option value="GoPay (083153778513)">GoPay (083153778513)</option>
+                        <option value="SeaBank (901292334773)">SeaBank (901292334773)</option>
+                    </select>
+                </div>
+
+                <!-- Catatan / Konsep Edit -->
+                <div>
+                    <label for="order-notes" class="block text-xs font-semibold text-slate-300 mb-1.5">Catatan / Konsep Edit</label>
+                    <textarea id="order-notes" rows="3" placeholder="Contoh: Edit jedag-jedug lagu DJ viral, foto/video siap saya kirim di chat WA..." class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border border-white/10 focus:border-cyan-400 focus:outline-none text-sm text-white placeholder-slate-500 transition resize-none"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-emerald-400 to-cyan-400 hover:from-emerald-300 hover:to-cyan-300 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2.5 transition transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                    </svg>
+                    <span>Kirim Pesanan ke WhatsApp</span>
+                </button>
+            </form>
+        </section>
+
+        <!-- 5. FOOTER -->
+        <footer class="text-center pb-6 pt-2">
+            <p class="text-xs sm:text-sm text-slate-500 font-medium">
+                &copy; 2026 <span class="text-slate-300 font-bold">REYXA</span> — Jasa Edit Alight Motion &amp; Status WA HD
+            </p>
+        </footer>
+
+    </div>
+
+    <script>
+        let toastTimeout;
+
+        // Show custom toast notification (never uses alert)
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toast-message');
+            toastMessage.textContent = message;
+            
+            toast.classList.remove('opacity-0', 'translate-y-4');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', 'translate-y-4');
+            }, 2600);
+        }
+
+        // Copy text to clipboard using reliable fallback
+        function copyText(text, customMessage) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast(customMessage || 'Berhasil disalin!');
+            } catch (err) {
+                showToast('Gagal menyalin otomatis.');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // Select package from pricing card and scroll to order section
+        function selectPackage(packageValue) {
+            const selectEl = document.getElementById('selected-package');
+            selectEl.value = packageValue;
+            showToast('Dipilih: ' + packageValue);
+            const orderSection = document.getElementById('order');
+            if (orderSection) {
+                orderSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Client-side QRIS image preview
+        function previewQRIS(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = document.getElementById('qris-image');
+                const placeholder = document.getElementById('qris-placeholder');
+                img.src = e.target.result;
+                img.classList.remove('hidden');
+                placeholder.classList.add('hidden');
+                showToast('Gambar QRIS berhasil dipasang!');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // Build pre-filled WhatsApp order link
+        function sendToWhatsApp(event) {
+            event.preventDefault();
+            const name = document.getElementById('customer-name').value.trim();
+            const pkg = document.getElementById('selected-package').value;
+            const payment = document.getElementById('payment-method').value;
+            const notes = document.getElementById('order-notes').value.trim() || '-';
+
+            const message = 
+                `Halo *REYXA*, saya mau order jasa edit video!\n\n` +
+                `*Nama:* ${name}\n` +
+                `*Paket:* ${pkg}\n` +
+                `*Pembayaran:* ${payment}\n` +
+                `*Catatan / Konsep:* ${notes}\n\n` +
+                `Mohon info selanjutnya ya, terima kasih!`;
+
+            const waUrl = `https://wa.me/6283153778513?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+            showToast('Membuka WhatsApp...');
+        }
+    </script>
+</body>
+</html>
